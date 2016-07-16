@@ -19,3 +19,7 @@ $ bower init
 ```
 
 Una vez creado este fichero se abre el que teníamos en nuestro proyecto Polymer y se copian las dependencias. De esta forma, solo con hacer `bower install` se descargarían todos los componentes que tenemos en el proyecto y se instalarían dentro de la carpeta bower components dentro de www.
+
+Dentro de la carpeta www debe ir el código fuente de la aplicación web que queremos que Cordova transforme en una aplicación Android.
+
+Una vez llegados hasta aquí, se puede compilar la aplicación Cordova para tener una primera versión de la aplicación móvil. Para ello el comando es el siguiente:
